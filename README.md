@@ -77,9 +77,11 @@ Runtime depends on the number and size of genomes, the selected ANI method, and 
 
 ## Development status
 
-Version 0.1.0 — Initial development release.
+Version 0.1.0 — Initial release.
 
-The FastANI workflow has been successfully tested using five bacterial genomes. ANIb and larger genome datasets require further validation.
+Both FastANI and ANIb workflows have been successfully tested on Google Colab. Performance benchmarking with larger genome datasets is ongoing.
+
+The maximum number of genomes that can be analyzed depends on the selected ANI method, genome sizes, and available Google Colab computational resources.
 
 ## Acknowledgments
 
