@@ -1,6 +1,5 @@
 # EasyANI
-derivation <img width="442" height="12" alt="image" src="https://github.com/user-attachments/assets/8315edee-c608-41d2-8640-d293723f5c14" />
-
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USERNAME/EasyANI/blob/main/EasyANI.ipynb)
 A user-friendly, browser-based tool for average nucleotide identity (ANI) analysis and visualization.
 
 ## Overview
