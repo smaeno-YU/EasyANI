@@ -1,7 +1,7 @@
 # EasyANI
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USERNAME/EasyANI/blob/main/EasyANI.ipynb)
-
 A user-friendly, browser-based tool for average nucleotide identity (ANI) analysis and visualization.
+No local installation. No command-line experience required.
 
 ## Overview
 
