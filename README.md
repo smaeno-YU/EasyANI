@@ -103,3 +103,10 @@ Users should cite the original publications for the software and ANI methods use
 EasyANI is released under the MIT License.
 
 Third-party software is subject to its respective licenses.
+
+## Citation
+
+A manuscript describing EasyANI is currently in preparation. Citation information will be provided here once the manuscript becomes publicly available.
+
+When using EasyANI, please also cite the original publications describing pyANI-plus and the selected ANI method (FastANI or ANIb).
+
